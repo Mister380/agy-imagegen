@@ -1,0 +1,9 @@
+.gstack/
+*.bak*
+LEDGER.jsonl
+ledger.jsonl
+blocked_until
+*.jpg
+*.png
+*.webp
+.DS_Store
